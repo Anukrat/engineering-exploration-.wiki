@@ -11,5 +11,7 @@
 |Electricity|Mechanical Power|
 |Switch On|Starts the process of folding|
 |Clothes|Folded clothes|
+## Black Box 
+
 
 
