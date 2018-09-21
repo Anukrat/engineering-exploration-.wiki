@@ -2,4 +2,6 @@
  “Design a Machine that should be able to fold the cloth (small sized dhoti) neatly in lesser time which should be user friendly and should not weigh over 4 kg and should acquire less space . In addition , machine should be able to pack the cloth which can reduce the extra work load of the employees .The cost of the machine should not exceed 5000 Rs .”
 
 ## Use case diagram :- 
+![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(5).png)
+##
 
