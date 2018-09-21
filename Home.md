@@ -3,5 +3,5 @@
 
 ## Use case diagram :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(5).png)
-##
+## Functional structure :-
 
