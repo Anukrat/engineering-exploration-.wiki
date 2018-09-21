@@ -6,6 +6,10 @@
 ## Functional structure :-
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(9).png)
 ## Lists of inputs and outputs :- 
-
+|Inputs|Outputs|
+|:-----|-------|
+|Electricity|Mechanical Power|
+|Switch On|Starts the process of folding|
+|Clothes|Folded clothes|
 
 
