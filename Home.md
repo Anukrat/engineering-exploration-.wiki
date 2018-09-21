@@ -14,7 +14,9 @@
 ## Black Box :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(3).png)
 ## Glass Box :- 
- 
+ ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(6).png)
+## Morphological Chart :- 
+
 
 
 
