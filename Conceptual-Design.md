@@ -25,7 +25,7 @@
 ### Concept 3 :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/concept%203.jpeg) 
 ### Concept 4 :- 
-![](https://github.com/Anukrat/engineering-exploration-/blob/master/Concept%204.jpeg)
+![](https://github.com/Anukrat/engineering-exploration-/blob/master/concept%204.jpeg)
 
 
 
