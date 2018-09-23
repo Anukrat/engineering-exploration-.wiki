@@ -1,4 +1,4 @@
-## Below are identified and prioritised :- 
+## Below are identified and prioritised Objectives:- 
 * User Friendly 
 * Time
 * Cost 
