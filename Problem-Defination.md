@@ -1,22 +1,6 @@
 
 # Clients interview 
-|S. no|Question|Interpreted Need|
-|:----|--------|----------------|
-|1.|What is the typical usage of the machine?|It is should be more effective then folding manually|
-|2.|What materials are used ?|Materials should be covererd by soft material .|
-|3.|What are your safety consideration?|Machine should not have sharp edges.|
-|4.|What is your Budget ?|Machine should be around 5000rs|
-|5.|Are moving parts is an issue ?|Machine is compact for household use also|
-|6.|What is the dimensions of the machine ?|Should have the approx size of the washing machine|
-|7.|Do you want a machine to fold the clothes or roll the clothes ?|Fold the clothes .|
-|8.|Do you want it for domestic or commercial purpose?|For commercial use .|
-|9.|How many clothes do you want to fold in a minute?|About 2-3 clothes.|
-|10.|Do you want the machine to pack the clothes?|It should have the function of packing.|
-|11.|Should the machine be automated or manual?|Semi – automated| 
-|12.|How much does a machine should weigh?|Around 10 – 12 kg|
-|13.|How many clothes machine should fold at once?|One cloth|
-|14.|Do want the machine to be portable or static ?|Should be portable .|
-|15.|Should the machine works on backup power or direct power ?|it should work on direct power .|
+![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(11).png)
 		
 ## Pcc chart
 
