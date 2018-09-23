@@ -17,6 +17,9 @@
  ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(6).png)
 ## Morphological Chart :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(8).png)
+## Concepts :- 
+### Concept 1 :- 
+
 
 
 
