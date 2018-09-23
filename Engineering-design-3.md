@@ -13,7 +13,7 @@
 |Time|6|
 |Cost |6|
 
-##Pugh Chart :- 
+ ## PUGH Chart :- 
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |:---------|---------|---------|---------|---------|
@@ -25,3 +25,14 @@
 |+ score|11|22|32|datum|
 |- score|7|6|0|datum|
 |Total|3|16|32|0|
+
+###The best concept which is selected is concept 3
+
+|Concept no.|Objectives|Score Given|Justification|
+|:----------|----------|-----|-----|-------------|
+|1|User friendly|
+  |Time|
+  |Cost|
+  |Folding|
+  |Compact|
+|2|
