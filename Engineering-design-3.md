@@ -17,11 +17,11 @@
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |:---------|---------|---------|---------|---------|
-|Folding|
-|Compact|
-|User Friendly|
-|Time|
-|Cost|
-|+ score|
-|- score|
-|Total|
+|Folding|-|+|++|datum|
+|Compact|0|+|+|datum|
+|User Friendly|+|+|+|datum|
+|Time|+|+|++|datum|
+|Cost|0|-|+|datum|
+|+ score|11|22|32|datum|
+|- score|7|6|0|datum|
+|Total|3|16|32|0|
