@@ -19,9 +19,10 @@
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(8).png)
 ## Concepts :- 
 ### Concept 1 :- 
+![](https://github.com/Anukrat/engineering-exploration-/blob/master/concept%201.jpg)
+### Concept 2 :- 
 
-
-
-
+### Concept 3 :- 
+### Concept 4 :- 
 
 
