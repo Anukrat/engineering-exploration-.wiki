@@ -23,7 +23,7 @@
 ### Concept 2 :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/concept%202.jpeg) 
 ### Concept 3 :- 
-![](https://github.com/Anukrat/engineering-exploration-/blob/master/concept%203.jpeg) 
+![](https://github.com/Anukrat/engineering-exploration-/blob/master/WhatsApp%20Image%202018-09-24%20at%2017.08.45.jpeg) 
 ### Concept 4 :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/concept%204.jpeg)
 
