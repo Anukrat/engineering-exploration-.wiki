@@ -3,6 +3,11 @@
 
 ## Use case diagram :- 
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(5).png)
+## User and system interaction:-
+|User|System|
+|:---|------|
+|Insertion of CLothes|It takes the cloth inside|
+|Dispensing of clothes|It dispense the cloth|
 ## Functional structure :-
 ![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(9).png)
 ## Lists of inputs and outputs :- 
