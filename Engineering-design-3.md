@@ -30,23 +30,23 @@
 
 |Concept no.|Objectives|Scores Given|Justification|
 |:----------|----------|------------|-------------|
-|1|Folding|-|In this concept, the folding is not done properly as compared to other concepts|
-| |Compact|0|As we can see in the figure its not as compact that we want as per the problem definition|
+|1|Folding|+|In this concept, the folding is not done properly as compared to other concepts|
+| |Compact|-|As we can see in the figure its not as compact that we want as per the problem definition|
 | |User Friendly|+|It is more user friendly as it can be operated with only one switch|
-| |Time|+|It takes lesser time as it have to spiral folding|
-| |Cost|0|Because of similar gears and motors and all the framework,it cost is similar to concept 4|
-|2|Folding|+|It folds properly according pattern similar to how we fold manually|
-| |Compact|+|It is compact as similar to concept 3 and it is more compact than concept 1 and 4|
-| |User Friendly|+|It operates very easily by the use of switch|
-| |Time|+|It takes less time to fold the clothes|
-| |Cost|-|Its production cost is high because of requirement of more gears and motors and also different framework|
-|3|Folding|++|It folds perfectly as per the pattern we require|
-| |Compact|+|It is as compact as concept 3|
-| |User Friendly|+|It operates on keys which is much easier to operate| 
-| |Time|++|It takes hardly few seconds to complete the process|
-| |Cost|+|It is economical to afford|
-|4|Folding|datum| |
-| |Compact|datum| |
-| |User Friendly|datum| |
-| |Time|datum| |
-| |Cost|datum| |
+| |Time|-|It takes more time as it have to spiral folding|
+| |Cost|-|Because of many gears and motors and all the framework,its cost is higher|
+|2|Folding|datum||
+| |Compact|datum||
+| |User Friendly|datum||
+| |Time|datum||
+| |Cost|datum||
+|3|Folding|+|It rolls the cloth without causing any damage and maintaining its originality |
+| |Compact|+|It is compact|
+| |User Friendly|-|It is not as easy to operate as compared| to other concept| 
+| |Time|+|It takes few seconds to complete the process|
+| |Cost|++|It is economical to afford|
+|4|Folding|+|It folds according to the pattern as given|
+| |Compact|-|It requires more space to operate|
+| |User Friendly|+|It is easier to use|
+| |Time|-|It consumes more time as compared to others |
+| |Cost|0|It costs similar to concept 3|
