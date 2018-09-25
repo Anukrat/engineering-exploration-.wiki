@@ -17,14 +17,14 @@
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |:---------|---------|---------|---------|---------|
-|Folding|-|+|++|datum|
-|Compact|0|+|+|datum|
-|User Friendly|+|+|+|datum|
-|Time|+|+|++|datum|
-|Cost|0|-|+|datum|
-|+ score|11|22|32|datum|
-|- score|7|6|0|datum|
-|Total|3|16|32|0|
+|Folding|+|datum|+|+|
+|Compact|-|datum|+|-|
+|User Friendly|+|datum|-|+|
+|Time|-|datum|+|-|
+|Cost|-|datum|++|0|
+|+ score|12|0|23|11|
+|- score|16|0|5|10|
+|Total|-4|0|18|1|
 
 ### The best concept which is selected is **concept 3**
 
